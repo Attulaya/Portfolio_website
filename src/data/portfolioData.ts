@@ -208,13 +208,6 @@ export const PUBLIC_REPOSITORIES: GitHubRepo[] = [
     description:
       'Exploratory data analysis workflow and statistical reporting compiled from YouTube dataset metrics.',
   },
-  {
-    name: 'SQL_Portfolio',
-    url: 'https://github.com/Attulaya/SQL_Portfolio',
-    language: 'SQL',
-    description:
-      'Structured SQL data exploration scripts and aggregation queries analyzing COVID-19 datasets.',
-  },
 ];
 
 export const SKILL_GROUPS: SkillGroup[] = [

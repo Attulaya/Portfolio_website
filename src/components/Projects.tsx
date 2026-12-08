@@ -119,7 +119,7 @@ export function Projects() {
             </a>
           </div>
 
-          <div className="grid grid-cols-1 md:grid-cols-2 gap-gutter-md">
+          <div className="grid grid-cols-1 lg:grid-cols-3 gap-gutter-md">
             {PUBLIC_REPOSITORIES.map((repo) => (
               <a
                 key={repo.name}
