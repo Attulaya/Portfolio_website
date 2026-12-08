@@ -1,0 +1,86 @@
+%PDF-1.4
+1 0 obj << /Type /Catalog /Pages 2 0 R >> endobj
+2 0 obj << /Type /Pages /Kids [3 0 R] /Count 1 >> endobj
+3 0 obj << /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Contents 4 0 R /Resources << /Font << /F1 5 0 R /F2 6 0 R >> >> >> endobj
+4 0 obj << /Length 7675 >>
+stream
+BT /F2 18 Tf 0.05 0.08 0.07 rg 1 0 0 1 48 746 Tm (ATTULAYA KUMAR SINGH) Tj ET
+BT /F2 10 Tf 0.2 0.35 0.15 rg 1 0 0 1 48 730 Tm (Data Engineer / Analytics Engineer  |  ACT Fibernet  |  Bengaluru, India) Tj ET
+BT /F1 8.8 Tf 0.3 0.34 0.32 rg 1 0 0 1 48 716 Tm (Email: attulaya@gmail.com   |   GitHub: github.com/Attulaya   |   LinkedIn: linkedin.com/in/attulaya-singh) Tj ET
+0.82 0.85 0.83 RG 0.7 w 48 706 m 564 706 l S
+BT /F1 9.2 Tf 0.18 0.2 0.19 rg 1 0 0 1 48 692 Tm (Data Engineer and Analytics Engineer with a background in Information Science and Engineering,) Tj ET
+BT /F1 9.2 Tf 0.18 0.2 0.19 rg 1 0 0 1 48 679.8 Tm (building scalable PySpark pipelines, OpenMetadata governance foundations, and analytical ML) Tj ET
+BT /F1 9.2 Tf 0.18 0.2 0.19 rg 1 0 0 1 48 667.5999999999999 Tm (systems that turn complex datasets into reliable business decisions.) Tj ET
+BT /F2 10.5 Tf 0.07 0.25 0.14 rg 1 0 0 1 48 647.3999999999999 Tm (EXPERIENCE) Tj ET
+0.82 0.85 0.83 RG 0.7 w 48 642.3999999999999 m 564 642.3999999999999 l S
+BT /F2 10 Tf 0.1 0.12 0.11 rg 1 0 0 1 48 629.3999999999999 Tm (ACT Fibernet  -  Data Engineer / Analytics Engineer) Tj ET
+BT /F1 8.8 Tf 0.35 0.38 0.36 rg 1 0 0 1 429 629.3999999999999 Tm (Current Role  |  Bengaluru, India) Tj ET
+BT /F1 9.2 Tf 0.18 0.2 0.19 rg 1 0 0 1 54 616.3999999999999 Tm (- Migrated legacy HTrunk-based pipelines to PySpark, improving data processing scalability and) Tj ET
+BT /F1 9.2 Tf 0.18 0.2 0.19 rg 1 0 0 1 54 604.1999999999998 Tm (  downstream model readiness.) Tj ET
+BT /F1 9.2 Tf 0.18 0.2 0.19 rg 1 0 0 1 54 591.9999999999998 Tm (- Implemented OpenMetadata to establish data governance and lineage foundations, cataloguing) Tj ET
+BT /F1 9.2 Tf 0.18 0.2 0.19 rg 1 0 0 1 54 579.7999999999997 Tm (  more than 7,000 data assets.) Tj ET
+BT /F1 9.2 Tf 0.18 0.2 0.19 rg 1 0 0 1 54 567.5999999999997 Tm (- Engineered automated data pipelines for internal ticketing systems, contributing to a 30%) Tj ET
+BT /F1 9.2 Tf 0.18 0.2 0.19 rg 1 0 0 1 54 555.3999999999996 Tm (  reduction in average ticket resolution time.) Tj ET
+BT /F1 9.2 Tf 0.18 0.2 0.19 rg 1 0 0 1 54 543.1999999999996 Tm (- Developed an end-to-end Python and PySpark pipeline for a CatBoost forecasting model, helping) Tj ET
+BT /F1 9.2 Tf 0.18 0.2 0.19 rg 1 0 0 1 54 530.9999999999995 Tm (  regional acquisition strategies offset localized churn by 15%.) Tj ET
+BT /F2 10 Tf 0.1 0.12 0.11 rg 1 0 0 1 48 514.7999999999995 Tm (Habuild Healthtech  -  Data Analyst Intern) Tj ET
+BT /F1 8.8 Tf 0.35 0.38 0.36 rg 1 0 0 1 476 514.7999999999995 Tm (Dec 2024 - Feb 2025) Tj ET
+BT /F1 9.2 Tf 0.18 0.2 0.19 rg 1 0 0 1 54 501.7999999999995 Tm (- Analysed diabetes and PCOD datasets to identify risk patterns and improved engagement by 20%.) Tj ET
+BT /F1 9.2 Tf 0.18 0.2 0.19 rg 1 0 0 1 54 489.5999999999995 Tm (- Applied NLP techniques across 500+ user feedback entries and delivered 10+ data summaries and) Tj ET
+BT /F1 9.2 Tf 0.18 0.2 0.19 rg 1 0 0 1 54 477.3999999999995 Tm (  interactive visualizations.) Tj ET
+BT /F2 10 Tf 0.1 0.12 0.11 rg 1 0 0 1 48 461.19999999999953 Tm (sa.global  -  Data Analyst Intern) Tj ET
+BT /F1 8.8 Tf 0.35 0.38 0.36 rg 1 0 0 1 476 461.19999999999953 Tm (Sep 2023 - Dec 2023) Tj ET
+BT /F1 9.2 Tf 0.18 0.2 0.19 rg 1 0 0 1 54 448.19999999999953 Tm (- Executed web scraping and market analysis across ERP and LCAP sectors; processed 10,000+ data) Tj ET
+BT /F1 9.2 Tf 0.18 0.2 0.19 rg 1 0 0 1 54 435.99999999999955 Tm (  points and conducted SWOT analyses.) Tj ET
+BT /F1 9.2 Tf 0.18 0.2 0.19 rg 1 0 0 1 54 423.79999999999956 Tm (- Collaborated with a 15-member cross-functional team and contributed to recommendations) Tj ET
+BT /F1 9.2 Tf 0.18 0.2 0.19 rg 1 0 0 1 54 411.59999999999957 Tm (  associated with a projected 2% Q4 revenue increase.) Tj ET
+BT /F2 10.5 Tf 0.07 0.25 0.14 rg 1 0 0 1 48 391.3999999999996 Tm (SELECTED PROJECTS) Tj ET
+0.82 0.85 0.83 RG 0.7 w 48 386.3999999999996 m 564 386.3999999999996 l S
+BT /F2 9.8 Tf 0.1 0.12 0.11 rg 1 0 0 1 48 373.3999999999996 Tm (Video Anomaly Detection  \(Python, TensorFlow, GAN, OpenCV, Deep Learning\)) Tj ET
+BT /F1 9.2 Tf 0.18 0.2 0.19 rg 1 0 0 1 54 360.3999999999996 Tm (- Developed a GAN-based video anomaly detection system using a Generator-Destroyer architecture) Tj ET
+BT /F1 9.2 Tf 0.18 0.2 0.19 rg 1 0 0 1 54 348.1999999999996 Tm (  and Gaussian filtering.) Tj ET
+BT /F1 9.2 Tf 0.18 0.2 0.19 rg 1 0 0 1 54 335.9999999999996 Tm (- Achieved 99.5% AUC on UCSD Ped2 and 90.5% AUC on Avenue dataset, with an estimated 40%) Tj ET
+BT /F1 9.2 Tf 0.18 0.2 0.19 rg 1 0 0 1 54 323.7999999999996 Tm (  reduction in manual review time simulated on test footage.) Tj ET
+BT /F2 9.8 Tf 0.1 0.12 0.11 rg 1 0 0 1 48 308.5999999999996 Tm (Customer Segmentation System  \(Python, K-Means, NLTK, Scikit-learn, Pandas\)) Tj ET
+BT /F1 9.2 Tf 0.18 0.2 0.19 rg 1 0 0 1 54 295.5999999999996 Tm (- Built an end-to-end customer segmentation pipeline using 400K+ retail transactions with) Tj ET
+BT /F1 9.2 Tf 0.18 0.2 0.19 rg 1 0 0 1 54 283.39999999999964 Tm (  RFM-style features and NLP keyword extraction.) Tj ET
+BT /F1 9.2 Tf 0.18 0.2 0.19 rg 1 0 0 1 54 271.19999999999965 Tm (- Segmented 4,372 customers into 11 behavioural clusters across five discovered product) Tj ET
+BT /F1 9.2 Tf 0.18 0.2 0.19 rg 1 0 0 1 54 258.99999999999966 Tm (  categories to support retention strategies.) Tj ET
+BT /F2 10.5 Tf 0.07 0.25 0.14 rg 1 0 0 1 48 238.79999999999967 Tm (TECHNICAL SKILLS) Tj ET
+0.82 0.85 0.83 RG 0.7 w 48 233.79999999999967 m 564 233.79999999999967 l S
+BT /F2 9 Tf 0.1 0.12 0.11 rg 1 0 0 1 48 220.79999999999967 Tm (Programming & Querying: ) Tj ET
+BT /F1 9 Tf 0.18 0.2 0.19 rg 1 0 0 1 176 220.79999999999967 Tm (Python, SQL, C++) Tj ET
+BT /F2 9 Tf 0.1 0.12 0.11 rg 1 0 0 1 48 208.29999999999967 Tm (Data Engineering: ) Tj ET
+BT /F1 9 Tf 0.18 0.2 0.19 rg 1 0 0 1 176 208.29999999999967 Tm (PySpark, ETL / ELT, Data Modeling, Data Quality, Data Governance, Data Lineage, OpenMetadata) Tj ET
+BT /F2 9 Tf 0.1 0.12 0.11 rg 1 0 0 1 48 195.79999999999967 Tm (Databases & Warehousing: ) Tj ET
+BT /F1 9 Tf 0.18 0.2 0.19 rg 1 0 0 1 176 195.79999999999967 Tm (BigQuery, MySQL, PostgreSQL, MSSQL) Tj ET
+BT /F2 9 Tf 0.1 0.12 0.11 rg 1 0 0 1 48 183.29999999999967 Tm (BI & Analytics: ) Tj ET
+BT /F1 9 Tf 0.18 0.2 0.19 rg 1 0 0 1 176 183.29999999999967 Tm (Power BI, Tableau, Apache Superset, Excel, Pandas, NumPy) Tj ET
+BT /F2 9 Tf 0.1 0.12 0.11 rg 1 0 0 1 48 170.79999999999967 Tm (Machine Learning & AI: ) Tj ET
+BT /F1 9 Tf 0.18 0.2 0.19 rg 1 0 0 1 176 170.79999999999967 Tm (Scikit-learn, TensorFlow, PyTorch, NLP, CatBoost) Tj ET
+BT /F2 9 Tf 0.1 0.12 0.11 rg 1 0 0 1 48 158.29999999999967 Tm (Platforms & Tools: ) Tj ET
+BT /F1 9 Tf 0.18 0.2 0.19 rg 1 0 0 1 176 158.29999999999967 Tm (Apache Airflow, Git, OpenMetadata) Tj ET
+BT /F2 10.5 Tf 0.07 0.25 0.14 rg 1 0 0 1 48 137.79999999999967 Tm (EDUCATION & CERTIFICATIONS) Tj ET
+0.82 0.85 0.83 RG 0.7 w 48 132.79999999999967 m 564 132.79999999999967 l S
+BT /F2 9.6 Tf 0.1 0.12 0.11 rg 1 0 0 1 48 119.79999999999967 Tm (NITTE Meenakshi Institute of Technology  -  B.E. Information Science & Engineering) Tj ET
+BT /F2 8.8 Tf 0.07 0.25 0.14 rg 1 0 0 1 434 119.79999999999967 Tm (2021 - 2025  |  CGPA: 9.13 / 10) Tj ET
+BT /F1 9.2 Tf 0.18 0.2 0.19 rg 1 0 0 1 54 106.79999999999967 Tm (- Certifications: Google Advanced Data Analytics \(Google\); Apache Superset Masterclass: Build) Tj ET
+BT /F1 9.2 Tf 0.18 0.2 0.19 rg 1 0 0 1 54 94.59999999999967 Tm (  Modern BI Dashboards \(2025\); ELEVATE Leadership Certification \(Dale Carnegie, 2025\); AWS Academy) Tj ET
+BT /F1 9.2 Tf 0.18 0.2 0.19 rg 1 0 0 1 54 82.39999999999966 Tm (  Graduate - Machine Learning for NLP \(AWS Academy\).) Tj ET
+endstream
+endobj
+5 0 obj << /Type /Font /Subtype /Type1 /BaseFont /Helvetica >> endobj
+6 0 obj << /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >> endobj
+xref
+0 7
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000115 00000 n 
+0000000251 00000 n 
+0000007978 00000 n 
+0000008048 00000 n 
+trailer << /Size 7 /Root 1 0 R >>
+startxref
+8123
+%%EOF
