@@ -45,8 +45,9 @@ export interface FeaturedProject {
   outcomesHeading: string;
   outcomes: OutcomeSegment[][];
   techStack: string[];
-  githubUrl: string;
+  ctaUrl: string;
   ctaLabel: string;
+  ctaIcon: 'code' | 'paper';
 }
 
 export interface GitHubRepo {

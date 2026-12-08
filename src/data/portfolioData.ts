@@ -155,8 +155,9 @@ export const FEATURED_PROJECTS: FeaturedProject[] = [
       ],
     ],
     techStack: ['Python', 'TensorFlow', 'GAN', 'OpenCV', 'Deep Learning'],
-    githubUrl: 'https://github.com/Attulaya',
-    ctaLabel: 'View on GitHub',
+    ctaUrl: 'https://ieeexplore.ieee.org/document/11070558',
+    ctaLabel: 'Read IEEE Research Paper',
+    ctaIcon: 'paper',
   },
   {
     id: 'customer-segmentation-system',
@@ -180,8 +181,9 @@ export const FEATURED_PROJECTS: FeaturedProject[] = [
       [{ text: 'Enabled data-driven customer retention strategies' }],
     ],
     techStack: ['Python', 'K-Means', 'NLTK', 'Scikit-learn', 'Pandas'],
-    githubUrl: 'https://github.com/Attulaya',
+    ctaUrl: 'https://github.com/Attulaya',
     ctaLabel: 'View on GitHub',
+    ctaIcon: 'code',
   },
 ];
 

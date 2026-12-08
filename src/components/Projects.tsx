@@ -1,4 +1,4 @@
-import { ArrowUpRight, Code2, FolderGit2, Star } from 'lucide-react';
+import { ArrowUpRight, Code2, FileText, FolderGit2, Star } from 'lucide-react';
 import { FEATURED_PROJECTS, PUBLIC_REPOSITORIES } from '../data/portfolioData';
 import { MotionBlock } from './MotionSection';
 
@@ -84,12 +84,16 @@ export function Projects() {
 
                 <footer className="px-gutter-lg py-gutter-md border-t border-outline flex items-center justify-between">
                   <a
-                    href={project.githubUrl}
+                    href={project.ctaUrl}
                     target="_blank"
                     rel="noopener noreferrer"
                     className="inline-flex items-center gap-2 text-label-lg text-on-surface hover:text-primary transition-colors duration-state-change"
                   >
-                    <Code2 className="w-4 h-4" aria-hidden="true" />
+                    {project.ctaIcon === 'paper' ? (
+                      <FileText className="w-4 h-4" aria-hidden="true" />
+                    ) : (
+                      <Code2 className="w-4 h-4" aria-hidden="true" />
+                    )}
                     <span>{project.ctaLabel}</span>
                     <ArrowUpRight className="w-4 h-4" aria-hidden="true" />
                   </a>
