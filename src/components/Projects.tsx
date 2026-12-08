@@ -1,4 +1,4 @@
-import { ArrowUpRight, Code2, FileText, FolderGit2, Star } from 'lucide-react';
+import { ArrowRight, ArrowUpRight, Code2, FileText, FolderGit2, Star } from 'lucide-react';
 import { FEATURED_PROJECTS, PUBLIC_REPOSITORIES } from '../data/portfolioData';
 import { MotionBlock } from './MotionSection';
 
@@ -18,7 +18,7 @@ export function Projects() {
           </h2>
         </MotionBlock>
 
-        {/* Featured Stitch Project Cards */}
+        {/* Featured Project Cards */}
         <div className="grid grid-cols-1 lg:grid-cols-2 gap-gutter-xl items-stretch">
           {FEATURED_PROJECTS.map((project, idx) => (
             <MotionBlock key={project.id} delay={0.05 * idx} className="h-full">
@@ -27,8 +27,11 @@ export function Projects() {
                   <div className="relative aspect-video bg-surface border-b border-outline overflow-hidden">
                     <img
                       src={project.image}
+                      width={project.imageWidth}
+                      height={project.imageHeight}
                       alt={project.imageAlt}
                       loading="lazy"
+                      decoding="async"
                       className="w-full h-full object-cover"
                     />
                   </div>
@@ -44,6 +47,28 @@ export function Projects() {
                     </header>
 
                     <p className="text-body-md text-on-surface-variant">{project.description}</p>
+
+                    {/* Architecture Flow */}
+                    <div className="bg-surface border border-outline rounded-md p-3 flex flex-col gap-2">
+                      <span className="font-mono text-[11px] text-on-surface-variant uppercase">
+                        ARCHITECTURE
+                      </span>
+                      <div className="flex flex-wrap items-center gap-1.5 font-mono text-[11px] text-on-surface">
+                        {project.architecture.map((step, sIdx) => (
+                          <span key={step} className="inline-flex items-center gap-1.5">
+                            <span className="px-2 py-0.5 rounded bg-surface-container border border-outline">
+                              {step}
+                            </span>
+                            {sIdx < project.architecture.length - 1 && (
+                              <ArrowRight
+                                className="w-3 h-3 text-primary shrink-0"
+                                aria-hidden="true"
+                              />
+                            )}
+                          </span>
+                        ))}
+                      </div>
+                    </div>
 
                     {/* Key Outcomes / Achievements */}
                     <div className="bg-surface-container-low border border-outline rounded-md p-gutter-md flex flex-col gap-gutter-xs">

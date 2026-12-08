@@ -1,11 +1,4 @@
-import {
-  BarChart3,
-  Box,
-  Brain,
-  Database,
-  GitBranch,
-  Terminal,
-} from 'lucide-react';
+import { BarChart3, Box, Brain, Database, GitBranch, Terminal } from 'lucide-react';
 import { SKILL_GROUPS } from '../data/portfolioData';
 import type { SkillGroup } from '../types/portfolio';
 import { MotionBlock } from './MotionSection';
@@ -38,9 +31,16 @@ export function Skills() {
             return (
               <MotionBlock key={group.id} delay={0.03 * idx} className="h-full">
                 <div className="h-full bg-surface-container border border-outline rounded-lg p-gutter-lg flex flex-col gap-gutter-md hover:border-primary/40 transition-colors duration-state-change">
-                  <div className="flex items-center gap-gutter-sm">
-                    <Icon className="w-5 h-5 text-primary shrink-0" aria-hidden="true" />
-                    <h3 className="font-headline text-title-md text-on-surface">{group.title}</h3>
+                  <div className="flex items-center justify-between gap-gutter-sm">
+                    <div className="flex items-center gap-gutter-sm min-w-0">
+                      <Icon className="w-5 h-5 text-primary shrink-0" aria-hidden="true" />
+                      <h3 className="font-headline text-title-md text-on-surface truncate">
+                        {group.title}
+                      </h3>
+                    </div>
+                    <span className="font-mono text-[11px] text-on-surface-variant px-2 py-0.5 rounded bg-surface-container-low border border-outline tabular-nums shrink-0">
+                      {String(group.skills.length).padStart(2, '0')}
+                    </span>
                   </div>
 
                   <div className="flex flex-wrap gap-gutter-sm">

@@ -18,7 +18,7 @@ export function App() {
     <MotionConfig reducedMotion="user">
       <div className="min-h-screen bg-surface text-on-surface flex flex-col">
         <Navbar />
-        <main className="flex-1">
+        <main id="main-content" className="flex-1">
           <Hero onOpenResume={() => setResumeOpen(true)} />
           <About />
           <Experience />
